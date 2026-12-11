@@ -1,0 +1,14 @@
+[project]
+name = "creditcard-fraud-detector"
+version = "0.1.0"
+description = "Detección de fraude en tarjetas de crédito con scikit-learn comparando modelos lineales y basados en árboles sobre datos altamente desbalanceados."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "huggingface-hub>=0.25.0",
+    "pandas>=2.2.0",
+    "scikit-learn>=1.5.0",
+]
+
+[tool.uv]
+package = false
